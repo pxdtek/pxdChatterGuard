@@ -25,6 +25,7 @@ When a key goes down again only a few milliseconds after it was released, that i
 - **Hotkey:** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> turns filtering on and off from anywhere (not on macOS).
 - **Built-in test.** "Simulate a bounce" sends a fake chatter burst through the real filter and tells you whether it was caught.
 - **Leaves other input alone.** Keystrokes that programs create (macros, remote desktop, on-screen keyboards, input methods) pass through untouched.
+- **Send feedback** from the settings or the tray menu: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system, whether it runs as administrator, and its settings) is included only if you leave it ticked, and you can read it first.
 - **Light.** The windows only exist while they are open. Sitting in the tray it uses about 13 MB of memory and no CPU while you aren't typing (or, with mouse buttons filtered, using the mouse). The monitor's log is a small fixed buffer in memory that is never saved.
 - **Start when I sign in**, optional. Running as administrator, it starts as administrator at sign-in too, without Windows asking each time.
 - **Works with [pxd Toolkit](https://github.com/pxdtek/pxdToolkit).** Its tray icon can be turned off and on there (or with **Show tray icon** in the settings; both stay in sync). With the icon hidden the filter keeps running, and starting the app again, or opening it from pxd Toolkit, brings the window back. Every window has the same dark pxd title bar and opens where you last left it, at the same size.
@@ -162,7 +163,7 @@ This download is a plain folder, not a signed `.app` bundle, so expect rough edg
 ## First run
 
 - The settings window opens and a tray icon appears (an X on a green tile; it dims while filtering is off).
-- **Click the tray icon** to open the settings. **Right-click** it for *Settings…*, *Chatter monitor…*, *Filtering* (on/off), *Restart as administrator* (Windows, while not running as administrator) and *Quit*.
+- **Click the tray icon** to open the settings. **Right-click** it for *Settings…*, *Chatter monitor…*, *Filtering* (on/off), *Restart as administrator* (Windows, while not running as administrator), *Send feedback…* and *Quit*.
 - Closing the window keeps the filter running in the tray. *Quit* (in the tray menu, or at the bottom of the Options tab) stops it.
 - Open the **Chatter monitor** and type normally for a while: anything that looks like chatter shows up there, blocked or not.
 - Switch on **Start when I sign in** to start with the system. It then starts quietly in the tray (`--minimized`) and only opens the window when something needs attention.

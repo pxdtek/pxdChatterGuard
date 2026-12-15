@@ -347,6 +347,7 @@ public partial class SettingsWindow : Window
         };
 
         Ctl<Button>("AddButton").Click += (_, _) => AddRule();
+        Ctl<Button>("FeedbackButton").Click += (_, _) => Feedback.Show(this);
         Ctl<Button>("MonitorButton").Click += (_, _) => OpenMonitor?.Invoke();
         Ctl<Button>("RetryButton").Click += (_, _) => _svc.StartBackend();
         Ctl<Button>("TestButton").Click += async (_, _) => await RunTestAsync();
