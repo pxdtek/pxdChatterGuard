@@ -19,6 +19,10 @@
     <Compile Include="..\..\Services\Autostart.cs" Link="Services\Autostart.cs" />
     <Compile Include="..\..\Platform\Elevation.cs" Link="Platform\Elevation.cs" />
     <Compile Include="..\..\pxdStandard.cs" Link="pxdStandard.cs" />
+    <Compile Include="..\..\pxdFeedback.cs" Link="pxdFeedback.cs" />
+    <Compile Include="..\..\Feedback.cs" Link="Feedback.cs" />
+    <Compile Include="..\..\BrandIcon.cs" Link="BrandIcon.cs" />
+    <Compile Include="..\..\SpadeIcon.cs" Link="SpadeIcon.cs" />
   </ItemGroup>
 
   <ItemGroup>

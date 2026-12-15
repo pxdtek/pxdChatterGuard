@@ -881,5 +881,21 @@ Test("a newer release replaces the app's files once its checksum matches", () =>
     }
 });
 
+Test("Send feedback: a ticket reaches a stand-in desk on this computer, never the real one", () =>
+{
+    var root = Path.Combine(Path.GetTempPath(), "pxdcg-feedback-" + Guid.NewGuid().ToString("N"));
+    Directory.CreateDirectory(root);
+    try
+    {
+        pxdStandard.pxdChrome.Configure("pxdChatterGuard", Path.Combine(root, "data"));
+        var (ok, detail) = pxdChatterGuard.Feedback.SelfTest(root, drawWindow: false);
+        Eq(true, ok, "ticket sent and remembered, secrets hidden: " + detail);
+    }
+    finally
+    {
+        try { Directory.Delete(root, recursive: true); } catch { }
+    }
+});
+
 Console.WriteLine($"{passed} passed, {failures} failed");
 return failures == 0 ? 0 : 1;

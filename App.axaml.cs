@@ -79,6 +79,9 @@ public partial class App : Application
         _toggleItem = new NativeMenuItem("Filtering") { ToggleType = MenuItemToggleType.CheckBox, IsChecked = true };
         _toggleItem.Click += (_, _) => _svc.SetEnabled(!_svc.Settings.Enabled);
 
+        var feedback = new NativeMenuItem("Send feedback…");
+        feedback.Click += (_, _) => Feedback.Show(_window);
+
         var quit = new NativeMenuItem("Quit");
         quit.Click += (_, _) => Quit();
 
@@ -92,6 +95,7 @@ public partial class App : Application
         }
 
         menu.Add(new NativeMenuItemSeparator());
+        menu.Add(feedback);
         menu.Add(quit);
 
         _tray = new TrayIcon
